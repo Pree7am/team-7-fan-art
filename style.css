@@ -10,7 +10,7 @@ html {
 }
 
 section {
-    scroll-margin-top: 80px; /* Adjust this to match your navbar height */
+    scroll-margin-top: 80px; 
 }
 
 /* Navbar Styling */
@@ -22,7 +22,7 @@ section {
     background: rgba(18, 18, 18, 0.95);
     position: sticky;
     top: 0;
-    z-index: 100; /* Higher than the side panel */
+    z-index: 100; 
     border-bottom: 1px solid #333;
 }
 
@@ -174,14 +174,14 @@ body {
 /* Side Panel Styling */
 .side-panel {
     height: 100%;
-    width: 0; /* Hidden by default */
+    width: 0; 
     position: fixed;
     z-index: 9999;
     top: 0;
     right: 0;
     background-color: #1a1a1a;
     overflow-x: hidden;
-    transition: 0.4s; /* Slide effect */
+    transition: 0.4s; 
     box-shadow: -5px 0 15px rgba(0,0,0,0.5);
     border-left: 2px solid #ff9800;
 }
@@ -222,4 +222,5 @@ footer {
 footer h3 {
     color: #ff9800;
     margin-bottom: 15px;
+
 }

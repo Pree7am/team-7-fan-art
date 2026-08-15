@@ -19,4 +19,4 @@ Topic: Team 7 Fan Art Showcase
 - AI tools (for guidance)
 
 # Live Link
-https://your-username.github.io/team-7-fan-art/
+https://Pree7am.github.io/team-7-fan-art/
